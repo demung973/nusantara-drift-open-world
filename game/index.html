@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara Drift — Kepulauan Tujuh Lentera</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #123a56;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow: hidden;
+  }
+  #wrap { position: relative; width: min(100vw, 177.78vh); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #caption {
+    text-align: center; color: #cfe8dc; font-size: 14px;
+    padding: 8px 4px 2px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="caption">
+    🏮 Nusantara Drift — jelajahi kepulauan, berlayar antar pulau,
+    nyalakan tujuh lentera. WASD / mouse bergerak · E perahu · M peta · F bicara
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
